@@ -1,0 +1,3 @@
+Private Set Intersection (PSI) enables two parties to compute the intersection of their private datasets without revealing non-intersecting elements.
+Existing PSI protocols, while efficient, still leak metadata such as dataset size, interaction patterns, and timing information.
+This project aims to design and implement a semi-honest, OPRF-based PSI system that minimizes metadata leakage while remaining practical for real-world deployment, and to evaluate the security-performance tradeoffs introduced by such mitigations
