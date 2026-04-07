@@ -1,0 +1,68 @@
+﻿=== Task 4: Performance Comparison (N = 100) ===
+Original size: n=100, m=100
+Padded size: n'=128, m'=128
+
+[Computation]
+1. Baseline total time: 350.888 ms
+2. Padded total time: 448.844 ms
+3. Overhead ratio (T_padded / T_baseline): 1.2792x
+
+[Communication]
+4. Baseline bytes: 9600 B
+5. Padded bytes: 12288 B
+6. Overhead ratio (Comm_padded / Comm_baseline): 1.2800x
+
+Verification: Baseline Intersects=50, Padded Intersects=50 (Expected=50)
+================================================
+
+=== Task 4: Performance Comparison (N = 250) ===
+Original size: n=250, m=250
+Padded size: n'=256, m'=256
+
+[Computation]
+1. Baseline total time: 868.3060 ms
+2. Padded total time: 864.2230 ms
+3. Overhead ratio (T_padded / T_baseline): 0.9953x
+
+[Communication]
+4. Baseline bytes: 24000 B
+5. Padded bytes: 24576 B
+6. Overhead ratio (Comm_padded / Comm_baseline): 1.0240x
+
+Verification: Baseline Intersects=125, Padded Intersects=125 (Expected=125)
+================================================
+
+=== Task 4: Performance Comparison (N = 500) ===
+Original size: n=500, m=500
+Padded size: n'=512, m'=512
+
+[Computation]
+1. Baseline total time: 1765.3680 ms
+2. Padded total time: 1753.5560 ms
+3. Overhead ratio (T_padded / T_baseline): 0.9933x
+
+[Communication]
+4. Baseline bytes: 48000 B
+5. Padded bytes: 49152 B
+6. Overhead ratio (Comm_padded / Comm_baseline): 1.0240x
+
+Verification: Baseline Intersects=250, Padded Intersects=250 (Expected=250)
+================================================
+
+=== Task 4: Performance Comparison (N = 1000) ===
+Original size: n=1000, m=1000
+Padded size: n'=1024, m'=1024
+
+[Computation]
+1. Baseline total time: 3467.5540 ms
+2. Padded total time: 3476.0520 ms
+3. Overhead ratio (T_padded / T_baseline): 1.0025x
+
+[Communication]
+4. Baseline bytes: 96000 B
+5. Padded bytes: 98304 B
+6. Overhead ratio (Comm_padded / Comm_baseline): 1.0240x
+
+Verification: Baseline Intersects=500, Padded Intersects=500 (Expected=500)
+================================================
+

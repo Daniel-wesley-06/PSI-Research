@@ -1,0 +1,9 @@
+﻿=== Task 5: Leakage Quantification (Entropy) ===
+n         n'        H(n|n') (bits)              Uncertainty range (n'/2)
+--------------------------------------------------------------------
+n=100  ->  n'=128  |  Entropy H(n|n')=6.0000 bits  |  Uncertainty range (n'/2)=64
+n=250  ->  n'=256  |  Entropy H(n|n')=7.0000 bits  |  Uncertainty range (n'/2)=128
+n=500  ->  n'=512  |  Entropy H(n|n')=8.0000 bits  |  Uncertainty range (n'/2)=256
+n=1000  ->  n'=1024  |  Entropy H(n|n')=9.0000 bits  |  Uncertainty range (n'/2)=512
+n=2000  ->  n'=2048  |  Entropy H(n|n')=10.0000 bits  |  Uncertainty range (n'/2)=1024
+n=3000  ->  n'=4096  |  Entropy H(n|n')=11.0000 bits  |  Uncertainty range (n'/2)=2048

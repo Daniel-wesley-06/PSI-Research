@@ -1,0 +1,84 @@
+﻿=== Task 3: Padded PSI (Original N = 100) ===
+Original size: n=100, m=100
+Padded size: n'=128, m'=128
+Padding overhead: 28 elements added for client/server.
+
+--- Verification ---
+Intersection Size: 50 (Expected base overlap: 50)
+Intersection Correctness Check: PASS
+
+--- Performance on Padded Sets ---
+Total Elements Processed (n',m'): 128, 128
+Total Execution Time (e2e runtime): 446.132 ms
+Client Comp Time (Blinding + Unblinding): 224.051 ms
+Server Comp Time (OPRF Eval + Own Set): 222.081 ms
+Per-Element Cost (total comp time / 128): 3.48541 ms/element
+Bytes sent (Client -> Server): 4096 B
+Bytes sent (Server -> Client): 8192 B
+Total Communication: 12288 B
+Bytes per element: 48 B/element
+========================================
+
+=== Task 3: Padded PSI (Original N = 250) ===
+Original size: n=250, m=250
+Padded size: n'=256, m'=256
+Padding overhead: 6 elements added for client/server.
+
+--- Verification ---
+Intersection Size: 125 (Expected base overlap: 125)
+Intersection Correctness Check: PASS
+
+--- Performance on Padded Sets ---
+Total Elements Processed (n',m'): 256, 256
+Total Execution Time (e2e runtime): 911.781 ms
+Client Comp Time (Blinding + Unblinding): 444.716 ms
+Server Comp Time (OPRF Eval + Own Set): 467.065 ms
+Per-Element Cost (total comp time / 256): 3.56164 ms/element
+Bytes sent (Client -> Server): 8192 B
+Bytes sent (Server -> Client): 16384 B
+Total Communication: 24576 B
+Bytes per element: 48 B/element
+========================================
+
+=== Task 3: Padded PSI (Original N = 500) ===
+Original size: n=500, m=500
+Padded size: n'=512, m'=512
+Padding overhead: 12 elements added for client/server.
+
+--- Verification ---
+Intersection Size: 250 (Expected base overlap: 250)
+Intersection Correctness Check: PASS
+
+--- Performance on Padded Sets ---
+Total Elements Processed (n',m'): 512, 512
+Total Execution Time (e2e runtime): 1755.54 ms
+Client Comp Time (Blinding + Unblinding): 883.608 ms
+Server Comp Time (OPRF Eval + Own Set): 871.932 ms
+Per-Element Cost (total comp time / 512): 3.42879 ms/element
+Bytes sent (Client -> Server): 16384 B
+Bytes sent (Server -> Client): 32768 B
+Total Communication: 49152 B
+Bytes per element: 48 B/element
+========================================
+
+=== Task 3: Padded PSI (Original N = 1000) ===
+Original size: n=1000, m=1000
+Padded size: n'=1024, m'=1024
+Padding overhead: 24 elements added for client/server.
+
+--- Verification ---
+Intersection Size: 500 (Expected base overlap: 500)
+Intersection Correctness Check: PASS
+
+--- Performance on Padded Sets ---
+Total Elements Processed (n',m'): 1024, 1024
+Total Execution Time (e2e runtime): 3515.48 ms
+Client Comp Time (Blinding + Unblinding): 1749.11 ms
+Server Comp Time (OPRF Eval + Own Set): 1765.72 ms
+Per-Element Cost (total comp time / 1024): 3.43246 ms/element
+Bytes sent (Client -> Server): 32768 B
+Bytes sent (Server -> Client): 65536 B
+Total Communication: 98304 B
+Bytes per element: 48 B/element
+========================================
+

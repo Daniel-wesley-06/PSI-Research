@@ -1,0 +1,40 @@
+=== N = 128 ===
+Intersection Size: 64 (Expected: 64)
+Total Elements Processed (n,m): 128, 128
+Total Execution Time (End-to-end PSI runtime): 444.727 ms
+Client Comp Time (Blinding + Unblinding): 219.549 ms
+Server Comp Time (OPRF Eval + Own Set): 225.178 ms
+Per-Element Cost (total comp time / 128): 3.47443 ms/element
+
+=== N = 256 ===
+Intersection Size: 128 (Expected: 128)
+Total Elements Processed (n,m): 256, 256
+Total Execution Time (End-to-end PSI runtime): 882.187 ms
+Client Comp Time (Blinding + Unblinding): 439.357 ms
+Server Comp Time (OPRF Eval + Own Set): 442.83 ms
+Per-Element Cost (total comp time / 256): 3.44604 ms/element
+
+=== N = 512 ===
+Intersection Size: 256 (Expected: 256)
+Total Elements Processed (n,m): 512, 512
+Total Execution Time (End-to-end PSI runtime): 1826.19 ms
+Client Comp Time (Blinding + Unblinding): 878.177 ms
+Server Comp Time (OPRF Eval + Own Set): 948.012 ms
+Per-Element Cost (total comp time / 512): 3.56678 ms/element
+
+=== N = 1024 ===
+Intersection Size: 512 (Expected: 512)
+Total Elements Processed (n,m): 1024, 1024
+Total Execution Time (End-to-end PSI runtime): 3409.89 ms
+Client Comp Time (Blinding + Unblinding): 1747.23 ms
+Server Comp Time (OPRF Eval + Own Set): 1662.15 ms
+Per-Element Cost (total comp time / 1024): 3.32948 ms/element
+
+=== N = 2048 ===
+Intersection Size: 1024 (Expected: 1024)
+Total Elements Processed (n,m): 2048, 2048
+Total Execution Time (End-to-end PSI runtime): 6760.25 ms
+Client Comp Time (Blinding + Unblinding): 3508.87 ms
+Server Comp Time (OPRF Eval + Own Set): 3250.38 ms
+Per-Element Cost (total comp time / 2048): 3.30041 ms/element
+

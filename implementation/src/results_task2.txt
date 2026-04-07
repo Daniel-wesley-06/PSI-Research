@@ -1,0 +1,60 @@
+=== N = 128 ===
+Intersection Size: 64 (Expected: 64)
+Total Elements Processed (n,m): 128, 128
+Total Execution Time (End-to-end PSI runtime): 440.303 ms
+Client Comp Time (Blinding + Unblinding): 217.351 ms
+Server Comp Time (OPRF Eval + Own Set): 222.952 ms
+Per-Element Cost (total comp time / 128): 3.43987 ms/element
+Bytes sent (Client -> Server): 4096 B
+Bytes sent (Server -> Client): 8192 B
+Total Communication: 12288 B
+Bytes per element: 48 B/element
+
+=== N = 256 ===
+Intersection Size: 128 (Expected: 128)
+Total Elements Processed (n,m): 256, 256
+Total Execution Time (End-to-end PSI runtime): 881.993 ms
+Client Comp Time (Blinding + Unblinding): 442.484 ms
+Server Comp Time (OPRF Eval + Own Set): 439.509 ms
+Per-Element Cost (total comp time / 256): 3.44529 ms/element
+Bytes sent (Client -> Server): 8192 B
+Bytes sent (Server -> Client): 16384 B
+Total Communication: 24576 B
+Bytes per element: 48 B/element
+
+=== N = 512 ===
+Intersection Size: 256 (Expected: 256)
+Total Elements Processed (n,m): 512, 512
+Total Execution Time (End-to-end PSI runtime): 1808.92 ms
+Client Comp Time (Blinding + Unblinding): 873.36 ms
+Server Comp Time (OPRF Eval + Own Set): 935.565 ms
+Per-Element Cost (total comp time / 512): 3.53306 ms/element
+Bytes sent (Client -> Server): 16384 B
+Bytes sent (Server -> Client): 32768 B
+Total Communication: 49152 B
+Bytes per element: 48 B/element
+
+=== N = 1024 ===
+Intersection Size: 512 (Expected: 512)
+Total Elements Processed (n,m): 1024, 1024
+Total Execution Time (End-to-end PSI runtime): 3364.48 ms
+Client Comp Time (Blinding + Unblinding): 1731.54 ms
+Server Comp Time (OPRF Eval + Own Set): 1632.94 ms
+Per-Element Cost (total comp time / 1024): 3.28562 ms/element
+Bytes sent (Client -> Server): 32768 B
+Bytes sent (Server -> Client): 65536 B
+Total Communication: 98304 B
+Bytes per element: 48 B/element
+
+=== N = 2048 ===
+Intersection Size: 1024 (Expected: 1024)
+Total Elements Processed (n,m): 2048, 2048
+Total Execution Time (End-to-end PSI runtime): 6734.57 ms
+Client Comp Time (Blinding + Unblinding): 3492.8 ms
+Server Comp Time (OPRF Eval + Own Set): 3240.77 ms
+Per-Element Cost (total comp time / 2048): 3.28788 ms/element
+Bytes sent (Client -> Server): 65536 B
+Bytes sent (Server -> Client): 131072 B
+Total Communication: 196608 B
+Bytes per element: 48 B/element
+
